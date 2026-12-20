@@ -1,12 +1,10 @@
 # 🛠 SystemHelper — Помощник по сети и системе Windows
 
-![Platform](https://shields.io)
-![Language](https://shields.io)
-![Portable](https://shields.io)
+**Platform:** Windows (x64) | **Language:** Delphi (VCL) | **Format:** Portable Single EXE
 
 **SystemHelper** — лёгкая портативная утилита (один `.exe` файл без установки и зависимостей) для быстрой диагностики сети, администрирования Windows, очистки системы и управления автозапуском современных браузеров (Microsoft Edge и Google Chrome). Написана на чистом Delphi (VCL) с прямым использованием системного API и реестра Windows.
 
-📥 **[Скачать последнюю версию SystemHelper.exe (Releases)](https://github.com)**
+📥 **[Скачать SystemHelper.exe напрямую (Последняя версия)](https://github.com/pawutas-commits/SystemHelper-Windows/releases/latest/download/SystemHelper.exe)**
 
 ---
 
@@ -28,11 +26,9 @@
 11. **Командная строка и PowerShell** — быстрый запуск системных консолей.
 12. **Удаление программ** (`appwiz.cpl`)
 
-*(Добавьте остальные пункты 13–27 по аналогии с пустой строкой перед заголовками вкладок `###`)*
-
 ---
 
 ## 🚀 Как пользоваться
-1. Скачайте файл `SystemHelper.exe` из раздела **[Releases](https://github.com)**.
+1. Скачайте файл `SystemHelper.exe` по прямой ссылке выше или из раздела **[Releases](https://github.com)**.
 2. Запустите файл (для системных настроек и сброса сети рекомендуется запуск **от имени администратора**).
-3. Выберите нужную вкладку и нажмите на кнопку инструмента — результат сразу отобразится в встроенном окне лога.
+3. Выберите нужную вкладку и нажмите на кнопку инструмента — результат сразу отобразится во встроенном окне лога.
